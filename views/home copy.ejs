@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="/css/Style.css">
+</head>
+<body>
+    home
+    <div>
+    <% for(let i=0; i<students.length; i++){ %>
+    <h1> ID:<%= students[i].id %></h1>
+    <h1> Name:<%= students[i].name %></h1>
+    <h1> Course:<%= students[i].course %></h1>
+    <h1> Age :<%= students[i].age %></h1>
+    <h1> FeesPaid :<%= students[i].feesPaid %></h1>
+    <h1> Marks :<%= students[i].marks %></h1>
+
+
+
+     <% if (students[i].marks >= 80) { %>
+        <h1>Excellent</h1>
+     <% }else if(students[i].marks >=50) { %>
+        <h1> Average</h1>
+     <% } else { %>
+        <h1>Needs Improvement</h1>
+     <% } %>
+
+
+
+
+     <% if ( students[i].feesPaid ) { %>
+        <h1>Fees paid → Paid</h1>
+     <% } else { %>
+        <h1>Fees not paid → Pending</h1>
+     <% } %>
+
+
+     <hr>
+
+    <% } %>
+    </div>
+    
+</body>
+</html>

@@ -1,0 +1,19 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background: linear-gradient(
+        to right,
+        #04202E,
+        #0f5e84,
+        #1786B4,
+        #4fb3da
+    );
+    color:#bdd8e9 ;
+
+    
+}
+
