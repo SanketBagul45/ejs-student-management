@@ -31,6 +31,38 @@ app.get("/home",(req,res)=>{
         age: 24,
         feesPaid: true,
         marks: 32
+    },
+     {
+        id: 4,
+        name: "Arjun Patel",
+        course: "Full Stack Development",
+        age: 23,
+        feesPaid: true,
+        marks: 78
+    },
+    {
+        id: 5,
+        name: "Neha Desai",
+        course: "Data Science",
+        age: 21,
+        feesPaid: false,
+        marks: 88
+    },
+    {
+        id: 6,
+        name: "Karan Mehta",
+        course: "Java Programming",
+        age: 22,
+        feesPaid: true,
+        marks: 35
+    },
+    {
+        id: 7,
+        name: "Pooja Shah",
+        course: "Web Development",
+        age: 20,
+        feesPaid: false,
+        marks: 64
     }
 ];
     res.render("home",{
@@ -66,6 +98,38 @@ app.get("/dashboard",(req,res)=>{
         age: 24,
         feesPaid: true,
         marks: 32
+    },
+    {
+        id: 4,
+        name: "Arjun Patel",
+        course: "Full Stack Development",
+        age: 23,
+        feesPaid: true,
+        marks: 78
+    },
+    {
+        id: 5,
+        name: "Neha Desai",
+        course: "Data Science",
+        age: 21,
+        feesPaid: false,
+        marks: 88
+    },
+    {
+        id: 6,
+        name: "Karan Mehta",
+        course: "Java Programming",
+        age: 22,
+        feesPaid: true,
+        marks: 35
+    },
+    {
+        id: 7,
+        name: "Pooja Shah",
+        course: "Web Development",
+        age: 20,
+        feesPaid: false,
+        marks: 64
     }
 ];
     res.render("dashboard",{
